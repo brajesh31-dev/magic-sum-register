@@ -1,0 +1,16 @@
+name: Magic square or layout discrepancy
+description: Report reproducible symbolic clue behavior
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: clues
+    attributes:
+      label: Nine symbolic clue digits or blanks and draft or applied state
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Expected and observed completion count, line sums, browser and viewport
+    validations:
+      required: true
