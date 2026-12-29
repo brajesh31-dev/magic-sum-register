@@ -43,10 +43,29 @@ flowchart TD
 
 ## Run and verify
 
-Serve site directory over HTTP; runtime has no dependencies. Node24 npm test checks the full permutation oracle, every completable clue projection and one-cell edit, exact match arrays, blank and duplicate receipts, line fixtures, geometry, input bounds and transactions. Hosted browser checks actual SVG clue/witness digits and geometry, all preset states, native keyboard and touch, exact table receipts, draft isolation, Apply/Undo/Reset, four widths × two motion settings, strict viewport overflow, local table scroll, custom404 and no errors. These are intended gates until actual hosted evidence.
+Serve site directory over HTTP; runtime has no dependencies. Node24 npm test checks the full permutation oracle, every completable clue projection and one-cell edit, exact match arrays, blank and duplicate receipts, line fixtures, geometry, input bounds and transactions. Hosted browser checks actual SVG clue/witness digits and geometry, all preset states, native keyboard and touch, exact table receipts, draft isolation, Apply/Undo/Reset, four widths × two motion settings, strict viewport overflow, local table scroll, custom404 and no errors. See the completed launch evidence below.
 
 ## Sources and limits
 
 Wichita State University [normal magic squares introduction](https://www.math.wichita.edu/~richardson/mathematics/magic%20squares/magicsquares-intro.html) provides the factual definition and magic sum. Original interface, artwork and independent algorithm; numerical example squares are mathematical facts derived by enumeration. NASA broad independent educational inspiration only, no entry or affiliation. No copied problem text, art, real data, persistence or audio.
 
 [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Notice](NOTICE.md). Public source availability does not grant a distribution license.
+
+## Verified launch (2026-12-29 UTC)
+
+[Open the deployed register](https://brajesh31-dev.github.io/magic-sum-register/) to explore the actual clue solver. The original source snapshot is `d2724e59c83fdcbd0b1401ff14b3b9ea833f5663` (26 approved paths, 34,081 bytes; exact modes and blob hashes verified).
+
+| Evidence | Completed result |
+| --- | --- |
+| [Pages workflow](https://github.com/brajesh31-dev/magic-sum-register/actions/runs/52565772907) | Node: three tests passed. Chromium: eight width/motion journeys passed. Static Pages deployment completed. |
+| [CodeQL workflow](https://github.com/brajesh31-dev/magic-sum-register/actions/runs/52565773291) | JavaScript/TypeScript and Actions analyses succeeded and uploaded results. |
+| Full oracle | 362,880 complete permutations, 141,002 unique clue states and 705,041 checks in the source test. |
+| Additional independent oracle | 100,522 distinct clue states and 603,132 checks based on the eight rotations/reflections of Lo Shu, independent of the production ordered row-triple generator. |
+| Live register | All preset witness states verified; actual 27 SVG cells, text digits, clue/generated classifications, eight line receipts, keyboard change, draft isolation, Undo and Reset. |
+| Repository health | Main only, zero open issues and pull requests; no open CodeQL, Dependabot, malware or secret scanning alerts at verification time. |
+
+### A concrete exploration
+
+Start from `800050000`. The eight completed witness line sums are each 15; the board marks two declared digits as clues and seven generated digits separately. The repeated-digit preset demonstrates a provable contradiction, but does not alter the applied board until Apply. Once applied, there are exactly zero completions, duplicate digit 5, an all-blank witness and em dashes for the unavailable witness sums. Undo recovers the original exact two-solution board. The empty preset gives eight possible boards, the first lexicographic witness `276951438`, and nine generated digits. A wrong center (4) has zero completions despite no duplicated clues. A fully correct board has one witness, whereas the complete sequence `123456789` has none. Reset restores the initial two clues and clears history. Pressing End while the first native select has keyboard focus creates a new draft `900050000` and its independently computed zero-completion receipt, without affecting the applied two-solution board.
+
+All data are fictional symbolic digits within a single page session. The method is educational arithmetic, not a prediction or a real-world allocation tool. Source and Pages publication only; no package, registry submission, distribution license or release is implied. See [verification details](docs/TESTING.md) for exact run evidence and coverage boundaries.
