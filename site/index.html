@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Magic Sum Register — exact normal 3×3 completion</title>
+<meta name="description" content="Explore exact completions of a symbolic normal 3×3 magic square.">
+<link rel="canonical" href="https://brajesh31-dev.github.io/magic-sum-register/"><link rel="stylesheet" href="./style.css">
+<link rel="icon" href="./art/register.svg"></head>
+<body><a class="skip" href="#bench">Skip to magic square bench</a>
+<header><span>MAGIC SUM / REGISTER</span><span>PUZZLE STUDIES · PLATE 10</span></header>
+<main><section class="intro"><div><p class="label">NINE SYMBOLS / EIGHT LINE SUMS</p>
+<h1>Set the clues.<br>Balance every line.</h1><p>Choose fixed digits or blanks in a normal three-by-three square.
+Count all exact completions containing each digit 1 through9 once, with every row,
+column and main diagonal summing to15. This is a symbolic arithmetic puzzle.</p></div>
+<img src="./art/register.svg" alt="Original magic square tile illustration" width="180" height="120"></section>
+<div class="bench" id="bench"><section class="plate"><p class="label">APPLIED / EXACT COMPLETION</p>
+<div class="plots"><figure><figcaption>Applied clue board</figcaption>
+<svg id="graph" viewBox="0 0 204 204" role="img" aria-label="Applied clue board"></svg></figure>
+<figure><figcaption>First valid completion</figcaption>
+<svg id="witness" viewBox="0 0 204 204" role="img" aria-label="First valid completion"></svg></figure>
+<figure><figcaption>Draft clue board</figcaption>
+<svg id="draft-graph" viewBox="0 0 204 204" role="img" aria-label="Draft clue board"></svg></figure></div>
+<p id="applied-receipt" class="receipt"></p><p id="draft-receipt" class="receipt draft"></p>
+<p class="label">APPLIED / EIGHT LINE RECEIPTS</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable line sums">
+<table><caption>Partial clue sum, missing positions, completed witness sum</caption>
+<thead><tr><th scope="col">Line</th><th scope="col">Clues sum</th><th scope="col">Blanks</th>
+<th scope="col">Witness sum</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>Clues have dark tiles; generated witness digits have lighter tiles. A missing witness remains blank.
+A complete line must sum to15; a partial line's sum need not yet be15.
+The count treats different fixed-grid arrangements as separate.</p></section>
+<aside><p class="label">CLUE CONTROL / DRAFT</p><p>Each native field is blank or one digit 1–9.</p>
+<div id="cells" class="bead-controls"></div>
+<div class="actions"><button id="apply">Apply</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p id="status" role="status"></p><p>History: <span id="history">0</span></p>
+<h2>Study clue boards</h2><div id="presets" class="presets"></div>
+<p>Contradictory clues are valid study states with zero completions.
+Change a draft, apply, undo or reset. Duplicate digits are explicitly listed in receipts.</p></aside></div>
+<section class="notes"><h2>Read the magic sum</h2><p>Reference: <a href="https://www.math.wichita.edu/~richardson/mathematics/magic%20squares/magicsquares-intro.html">Wichita State University notes on normal magic squares</a>.
+Since digits1 through9 sum to45, three equal rows must each sum to15.
+A normal three-by-three magic square also satisfies all three columns and both main diagonals.</p></section></main>
+<footer>Independent arithmetic education · symbolic digits · no stored data</footer>
+<script type="module" src="./app.mjs"></script></body></html>
